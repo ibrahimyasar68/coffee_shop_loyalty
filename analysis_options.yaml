@@ -7,6 +7,13 @@
 
 # The following line activates a set of recommended lints for Flutter apps,
 # packages, and plugins designed to encourage good coding practices.
+# Dart analizi yalnızca lib/ ve test/ ile ilgilensin; derleme çıktısı ve
+# platform iskeleleri Dart kodu değil.
+analyzer:
+  exclude:
+    - build/**
+    - android/**
+    - ios/**
 include: package:flutter_lints/flutter.yaml
 
 linter:
