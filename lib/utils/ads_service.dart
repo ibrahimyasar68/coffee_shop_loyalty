@@ -32,8 +32,11 @@ class AdsService {
   static const _realInterstitialAndroid =
       'ca-app-pub-2349446548941129/2807660537';
 
-  // iOS sürümü planlanmıyor; çıkılacak olursa AdMob'da ayrı bir uygulama
-  // kaydı açılıp bu iki değerin iOS karşılıkları buraya yazılmalı.
+  // iOS uygulaması çalışıyor ama AdMob kaydı App Store'a çıkarken açılacak:
+  // iOS'ta mağazada listelenmeyen uygulamaya zaten gerçek reklam gelmiyor.
+  // O gün AdMob'da ayrı bir iOS uygulaması kaydı açılıp buradaki iki değer ile
+  // ios/Flutter/Release.xcconfig içindeki GAD_APP_ID doldurulacak.
+  // Placeholder dururken iOS RELEASE build'i açılışta çöker; debug etkilenmez.
   static const _realBannerIos = 'ca-app-pub-0000000000000000/0000000000';
   static const _realInterstitialIos = 'ca-app-pub-0000000000000000/0000000000';
 
