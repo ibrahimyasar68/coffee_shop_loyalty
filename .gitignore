@@ -58,5 +58,11 @@ build/
 **/*.p12
 **/*.pem
 
-# Oturum devir notu — yerelde kalır, repoya girmez
+# Oturum devir notu — yerelde kalır, repoya girmez.
+# İçinde admin kurtarma kodu geçiyor; repo public olduğu için asla commit edilmemeli.
 docs/BURADAN-DEVAM.md
+/DEVAM.md
+
+# Yayın paketleri — 50 MB+, repoda tutulmuyor
+*.aab
+*.apk
