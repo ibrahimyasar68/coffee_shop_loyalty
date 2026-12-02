@@ -48,7 +48,9 @@ dependencies:
 
 flutter_launcher_icons:
   android: true
-  # ios: true
+  ios: true
+  # App Store saydam simge kabul etmiyor; kaynak PNG'de alfa kanalı var.
+  remove_alpha_ios: true
   image_path: "assets/icon/app_icon.png"
 
 dev_dependencies:
@@ -70,6 +72,12 @@ dev_dependencies:
 
 # The following section is specific to Flutter packages.
 flutter:
+
+  # Swift Package Manager kapalı: google_mobile_ads yalnızca CocoaPods
+  # destekliyor, bağımlılığı webview_flutter_wkwebview ise SPM kullanıyor.
+  # İkisi aynı anda açıkken `pod install` çakışmayla düşüyor.
+  config:
+    enable-swift-package-manager: false
 
   # Localization (gen_l10n) — ARB dosyalarından AppLocalizations üretir.
   generate: true

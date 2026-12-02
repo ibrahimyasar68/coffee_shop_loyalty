@@ -1,1 +1,9 @@
+#include? "Pods/Target Support Files/Pods-Runner/Pods-Runner.release.xcconfig"
 #include "Generated.xcconfig"
+
+// AdMob uygulama kimliği — Info.plist'teki GADApplicationIdentifier buradan okunur.
+// ⚠️ PLACEHOLDER: AdMob'da iOS uygulaması kaydı henüz açılmadı. Bu değerle
+// yapılan release build, SDK başlarken GADInvalidInitializationException ile
+// ÇÖKER. App Store'a çıkmadan önce gerçek kimlikle değiştirilmeli
+// (lib/utils/ads_service.dart içindeki iOS ad unit ID'leri de aynı şekilde).
+GAD_APP_ID = ca-app-pub-0000000000000000~0000000000
